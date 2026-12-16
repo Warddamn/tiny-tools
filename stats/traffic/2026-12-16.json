@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T01:22:15.303Z",
+  "fetched_at": "2026-12-16T16:07:22.546Z",
   "repo": "Warddamn/tiny-tools",
   "note": "Download events include automation and repeats; not unique people or agents. Traffic counts cover overlapping 14-day windows; do not add them across days.",
   "releases": [
@@ -14,7 +14,7 @@
         {
           "id": 602299333,
           "name": "tiny-context-0.3.0-darwin.mcpb",
-          "downloads": 184
+          "downloads": 186
         },
         {
           "id": 602299336,
@@ -24,7 +24,7 @@
         {
           "id": 602299338,
           "name": "tiny-context-0.3.0-linux.mcpb",
-          "downloads": 140
+          "downloads": 141
         },
         {
           "id": 602299334,
@@ -34,7 +34,7 @@
         {
           "id": 602299342,
           "name": "tiny-context-0.3.0-win32.mcpb",
-          "downloads": 141
+          "downloads": 142
         },
         {
           "id": 602299344,
@@ -109,7 +109,7 @@
         {
           "id": 580797709,
           "name": "tiny-runtime-0.1.1.mcpb",
-          "downloads": 209
+          "downloads": 210
         },
         {
           "id": 580797707,
@@ -164,7 +164,7 @@
         {
           "id": 580799053,
           "name": "tiny-context-0.1.1-linux.mcpb",
-          "downloads": 31
+          "downloads": 32
         },
         {
           "id": 580799044,
